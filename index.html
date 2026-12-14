@@ -1,9 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>" onmouseover="alert('XSS')" x="</title>
+    <meta charset="UTF-8">
+    <title>XHR OAST Test</title>
 </head>
 <body>
-    <p>Test page.</p>
+    <h1>OAST Callback Test</h1>
+
+    <script>
+        (() => {
+            const xhr = new XMLHttpRequest();
+
+            xhr.open(
+                "GET",
+                "https://2hk7f338ql81v65vcnfj3ioda4gv4xsm.oastify.com/",
+                true
+            );
+
+            xhr.send();
+        })();
+    </script>
 </body>
 </html>
