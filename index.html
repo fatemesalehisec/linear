@@ -1,24 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>XHR OAST Test</title>
-</head>
+<html>
 <body>
-    <h1>OAST Callback Test</h1>
-
-    <script>
-        (() => {
-            const xhr = new XMLHttpRequest();
-
-            xhr.open(
-                "GET",
-                "https://2hk7f338ql81v65vcnfj3ioda4gv4xsm.oastify.com/",
-                true
-            );
-
-            xhr.send();
-        })();
-    </script>
+  <script>
+    fetch('https://bze1z69o0ps5xms0kqp3w7isyj4as1opd.oastify.com/js-executed')
+      .catch(() => {});
+  </script>
 </body>
 </html>
